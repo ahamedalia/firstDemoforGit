@@ -9,7 +9,7 @@ public class FApplication {
     public static void main(String[] args) {
         SpringApplication.run(FApplication.class, args);
 
-        System.out.println("ahamed ali");
+        System.out.println("ahamed ali");//kjkj
         System.out.println("zeen ali");
     }
 
